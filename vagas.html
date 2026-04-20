@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vagas Gupy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #b6b2b2;
+            padding: 20px;
+            color: #333;
+        }
+
+        .header {
+            max-width: 1400px;
+            margin: 0 auto 30px;
+            background: white;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 8px;
+        }
+
+        .header .stats {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .vagas {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 20px;
+        }
+
+        .vaga {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            transition: box-shadow 0.2s;
+        }
+
+        .vaga:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .vaga-titulo {
+            font-size: 18px;
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .vaga-empresa {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .vaga-info {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .info-row {
+            display: flex;
+            font-size: 14px;
+        }
+
+        .info-label {
+            font-weight: 500;
+            color: #555;
+            min-width: 110px;
+        }
+
+        .info-value {
+            color: #333;
+        }
+
+        .vaga-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #f0f0f0;
+            color: #555;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .tag-palavra {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .vaga-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2196F3;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .vaga-link:hover {
+            background: #1976D2;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Vagas Gupy</h1>
+        <div class="stats">Total de vagas encontradas: 42</div>
+    </div>
+
+    <div class="vagas">
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor de Software Frontend - Pleno (React / Next.js)</div>
+            <div class="vaga-empresa">Montreal | Tecnologia e Inovação</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">10/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">frontend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://montreal.gupy.io/job/eyJqb2JJZCI6MTA5MjM5MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">React Frontend Developer Pleno - REMOTO</div>
+            <div class="vaga-empresa">#Sejaveriter</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">05/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">frontend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://verity.gupy.io/job/eyJqb2JJZCI6MTA5NDI4NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor(a) Java Pleno - Modernização e Sistemas Comerciais</div>
+            <div class="vaga-empresa">Porto</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Presencial</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://porto.gupy.io/job/eyJqb2JJZCI6MTEwNTI4NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">Numen It Solucoes Em Tecnologia Ltda</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://numenit.gupy.io/job/eyJqb2JJZCI6MTEwNTc5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Jr - Ruby on Rails</div>
+            <div class="vaga-empresa">Pitzi</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+            </div>
+            <a href="https://pitzi.gupy.io/job/eyJqb2JJZCI6MTEwNTc1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Python | Pleno</div>
+            <div class="vaga-empresa">ICI – Instituto das Cidades Inteligentes</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+            </div>
+            <a href="https://ici.gupy.io/job/eyJqb2JJZCI6MTEwNTY5NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor(a) PL/SQL Sr</div>
+            <div class="vaga-empresa">Stefanini Group</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://stefanini.gupy.io/job/eyJqb2JJZCI6MTEwMzY5OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Web de Integração Pleno (Ensemble, Caché)</div>
+            <div class="vaga-empresa">Shift</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://shift.gupy.io/job/eyJqb2JJZCI6MTEwMzA1NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">ANALISTA DESENVOLVEDOR PL</div>
+            <div class="vaga-empresa">Stefanini Group</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">26/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://stefanini.gupy.io/job/eyJqb2JJZCI6MTEwMzUwMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">Minsait an Indra Company</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">26/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://minsait.gupy.io/job/eyJqb2JJZCI6MTEwNDUzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Júnior (PL/SQL)</div>
+            <div class="vaga-empresa">Nexdom Healthtech</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">25/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTA5ODA4NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Alta Plataforma (CÓPIA)</div>
+            <div class="vaga-empresa">Certsys</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">25/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+            </div>
+            <a href="https://certsys.gupy.io/job/eyJqb2JJZCI6MTA3Nzc2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">DESENVOLVEDOR WEB PL</div>
+            <div class="vaga-empresa">CAOA</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Presencial</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">25/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">desenvolvedor</span>
+            </div>
+            <a href="https://caoa.gupy.io/job/eyJqb2JJZCI6MTA3NDI3MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Backend Node.js Pleno</div>
+            <div class="vaga-empresa">Deliver IT</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">25/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://deliverit.gupy.io/job/eyJqb2JJZCI6MTEwNDM0NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desarrollador Backend Jr.</div>
+            <div class="vaga-empresa">Stefanini Latam</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">24/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+            </div>
+            <a href="https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTEwMzg2MTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desarrollador Backend Jr.</div>
+            <div class="vaga-empresa">Stefanini Latam</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">24/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+            </div>
+            <a href="https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTEwMzEyOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Software Engineer Pl | Backend | Pagamentos</div>
+            <div class="vaga-empresa">Dasa Tecnologia</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">23/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://dasatecnologia.gupy.io/job/eyJqb2JJZCI6MTEwMjY2MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Backend Java Pleno</div>
+            <div class="vaga-empresa">Extractta</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">20/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://extractta.gupy.io/job/eyJqb2JJZCI6MTEwMjMzNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor de Sofware Cloud Pleno (Backend)</div>
+            <div class="vaga-empresa">SiDi</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Campinas - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">17/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://sidi.gupy.io/job/eyJqb2JJZCI6MTEwMDQwODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor BackEnd Pleno - JavaScript/Node</div>
+            <div class="vaga-empresa">DataRain Consulting - Careers</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">12/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+            </div>
+            <a href="https://dataraincareers.gupy.io/job/eyJqb2JJZCI6MTA5ODA4MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Backend Java - Pleno</div>
+            <div class="vaga-empresa">VENHA SER #SANGUELARANJA 🧡🚀</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">11/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://fcamara.gupy.io/job/eyJqb2JJZCI6MTA5NzYzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">DESENVOLVEDOR BACKEND PL</div>
+            <div class="vaga-empresa">Globalweb</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Pessoa Jurídica</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">05/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTA5MjQ4MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Engenharia de Software Backend Jr - Vaga afirmativa para Pessoas com Deficiência (PcD)</div>
+            <div class="vaga-empresa">Itaú Unibanco</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">05/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://vemproitau.gupy.io/job/eyJqb2JJZCI6MTA4ODA1MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">1. Java Backend Developer | Jr (Remote)</div>
+            <div class="vaga-empresa">Invillia</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">05/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://invillia.gupy.io/job/eyJqb2JJZCI6MTA5MzI0NzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora Backend Pleno</div>
+            <div class="vaga-empresa">Vagas Simples Dental</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">03/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">backend</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://recursoshumanos.gupy.io/job/eyJqb2JJZCI6MTA5MzE0NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">Numen It Solucoes Em Tecnologia Ltda</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">27/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://numenit.gupy.io/job/eyJqb2JJZCI6MTEwNTc5ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">Minsait an Indra Company</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">26/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://minsait.gupy.io/job/eyJqb2JJZCI6MTEwNDUzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Analista Pleno FullStack</div>
+            <div class="vaga-empresa">Vivo Digital</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">26/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+            </div>
+            <a href="https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTA5OTgxODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Júnior (PL/SQL)</div>
+            <div class="vaga-empresa">Nexdom Healthtech</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">25/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTA5ODA4NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora Fullstack Node.js/Vue.js Pl (Remoto) - 7599</div>
+            <div class="vaga-empresa">Starian</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">24/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://starian.gupy.io/job/eyJqb2JJZCI6MTA5OTc1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Analista Pleno FullStack</div>
+            <div class="vaga-empresa">Vivo Digital</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">24/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+            </div>
+            <a href="https://vivodigital.gupy.io/job/eyJqb2JJZCI6MTA5OTgxNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor FullStack Jr</div>
+            <div class="vaga-empresa">Koode</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Híbrido</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Pessoa Jurídica</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">23/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+            </div>
+            <a href="https://koode.gupy.io/job/eyJqb2JJZCI6MTEwMjYxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">DESENVOLVEDOR FULLSTACK PLENO</div>
+            <div class="vaga-empresa">Cacau Show</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Itapevi - SP</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Presencial</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">23/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://cacaushow.gupy.io/job/eyJqb2JJZCI6MTEwMjYwMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor FullStack Pleno</div>
+            <div class="vaga-empresa">Be.Aliant</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Pessoa Jurídica</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">20/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://bealiant.gupy.io/job/eyJqb2JJZCI6MTA4NjY4OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora Fullstack Java/React Pl (Remoto) - 1534</div>
+            <div class="vaga-empresa">Starian</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">17/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://starian.gupy.io/job/eyJqb2JJZCI6MTA5MzE1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack PL</div>
+            <div class="vaga-empresa">Minsait an Indra Company</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">12/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://minsait.gupy.io/job/eyJqb2JJZCI6MTA5NzQ1MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno (Node, Typescript)</div>
+            <div class="vaga-empresa">BAUK TECH LTDA</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">São Paulo - SP</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">11/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+            </div>
+            <a href="https://vaga-ja.com/vagas/bauk-tech-ltda/desenvolvedor-fullstack-pleno-node-typescript?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">V.tal | o futuro passa por aqui</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">10/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://vtal.gupy.io/job/eyJqb2JJZCI6MTA5MDA3OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora FullStack Pleno (Python e React)</div>
+            <div class="vaga-empresa">Neogrid Carreiras</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">09/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTA2Njg2MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora FullStack Pleno (Java e React)</div>
+            <div class="vaga-empresa">Neogrid Carreiras</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">09/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTA2NjU4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Desenvolvedor Fullstack Pleno</div>
+            <div class="vaga-empresa">Cadastra</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">03/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://cadastra.gupy.io/job/eyJqb2JJZCI6MTA4NTk2MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+        <div class="vaga">
+            <div class="vaga-titulo">Pessoa Desenvolvedora FullStack Pleno (Python e React)</div>
+            <div class="vaga-empresa">Neogrid Carreiras</div>
+            <div class="vaga-info">
+                <div class="info-row"><span class="info-label">Localização:</span><span class="info-value">Não informado</span></div>
+                <div class="info-row"><span class="info-label">Modelo:</span><span class="info-value">Remoto</span></div>
+                <div class="info-row"><span class="info-label">Contratação:</span><span class="info-value">Efetivo</span></div>
+                <div class="info-row"><span class="info-label">Publicada em:</span><span class="info-value">02/03/2026</span></div>
+            </div>
+            <div class="vaga-tags">
+                <span class="tag tag-palavra">fullstack</span>
+                <span class="tag">PcD</span>
+            </div>
+            <a href="https://neogridcarreiras.gupy.io/job/eyJqb2JJZCI6MTA2NzU2OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal" target="_blank" class="vaga-link">Ver vaga</a>
+        </div>
+    </div>
+</body>
+</html>
